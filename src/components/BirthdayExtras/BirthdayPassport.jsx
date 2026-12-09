@@ -148,7 +148,7 @@ export const BirthdayPassport = () => {
               </p>
               <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-400/20 text-amber-200 border border-amber-300/40 text-xs font-bold">
                 <Award className="w-4 h-4" />
-                <span>Verified By Your Bestie Forever</span>
+                <span>Verified By Aapka Gitu • Pati & Bestie Forever ❤️</span>
               </div>
               <div>
                 <button

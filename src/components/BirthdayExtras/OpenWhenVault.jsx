@@ -103,7 +103,7 @@ export const OpenWhenVault = () => {
               </div>
 
               <span className="inline-block text-xs font-outfit font-bold uppercase tracking-widest text-rose-500 pt-3 border-t border-pink-100 shrink-0">
-                — Forever Your Bestie 👑
+                — Aapka Gitu • Pati & Bestie 👑❤️
               </span>
             </motion.div>
           </motion.div>

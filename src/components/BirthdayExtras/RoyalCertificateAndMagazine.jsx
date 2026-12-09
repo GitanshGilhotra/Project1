@@ -64,7 +64,7 @@ export const RoyalCertificateAndMagazine = () => {
 
     ctx.fillStyle = '#9d174d';
     ctx.font = 'bold 24px Georgia, serif';
-    ctx.fillText('Signed: Your Bestie Forever ❤️', 350, 745);
+    ctx.fillText('Signed: Aapka Gitu (Pati & Bestie) ❤️', 350, 745);
     ctx.fillText(`Birthday Edition • ${new Date().toLocaleDateString()}`, 850, 745);
 
     const link = document.createElement('a');

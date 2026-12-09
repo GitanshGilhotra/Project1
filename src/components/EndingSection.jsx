@@ -52,7 +52,7 @@ export const EndingSection = () => {
         <div className="pt-8 border-t border-pink-400/30 text-pink-200/70 font-outfit text-sm flex items-center justify-center gap-2">
           <span>Made With Infinite Love ❤️</span>
           <span>•</span>
-          <span>Forever Your Bestie</span>
+          <span>Aapka Gitu • Husband & Bestie Forever</span>
         </div>
       </motion.div>
     </section>

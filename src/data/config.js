@@ -404,11 +404,11 @@ Zindagi ke kuch dino mein jab mann thoda sa bhaari ya udaas hua, jis shanti aur 
 
 Abhi toh itni saari baatein, itne saare plans aur itni saari chhoti khushiyan saath jeeni baaki hain — pehli baar aapko saamne dekh kar thoda sa sharmake fir sabse lamba hug lena, bina ghadi dekhe ghanton baatein karna, aapki har silly zidd poori karna, aur har chhoti si khushi ko saath milkar celebrate karna. Uss din ka intezaar main har roz ek chhote bache ki tarah karta hun! 🤗
 
-Aaj aapke Birthday par meri bas yahi dua hai ki zindagi kabhi aapki aankhon ki chamak aur aapke chehre ki yeh masoom smile kam na hone de. Chahe koi bhi mod aaye, koi bhi mushkil ho — aapka yeh Bestie hamesha aapke saath khada milega, aapko samajhne ke liye, hasane ke liye aur duniya bhar ki izzat aur pyar dene ke liye.
+Aaj aapke Birthday par meri bas yahi dua hai ki zindagi kabhi aapki aankhon ki chamak aur aapke chehre ki yeh masoom smile kam na hone de. Chahe koi bhi mod aaye, koi bhi mushkil ho — aapka Gitu, aapka Pati aur aapka Bestie hamesha aapke saath khada milega, aapko samajhne ke liye, hasane ke liye aur duniya bhar ki izzat aur pyar dene ke liye.
 
 Happiest Birthday & Happy 8 Months, Meri Jaan-e-Jahan! Aaj poora din bas khul kar jeena, kyunki aap duniya ki har khushi deserve karte ho. 🎂❤️
 Forever & Always,
-Your Bestie 👑`,
+Aapka Gitu • Pati & Bestie 👑❤️`,
     ps: "P.S. Aaj sirf smile karna aur apni saari wishes maang lena — aapki har khushi meri zimmedari hai! 🎂🧿🫂"
   },
 
@@ -429,6 +429,9 @@ Your Bestie 👑`,
     gedi: "Future Plan Unlocked: Midnight Drive & Endless Baatein! 🚗🌙🍕",
     birthday: "Happy Birthday Cake & Wishes Everywhere! 🎂🎉💖",
     "gilli puchie": "First Meet Pe Tight Hugs & Unlimited Love! 😚💋🤗",
-    bestie: "Aapka Bestie & Forever #1 Fan! ❤️🌸✨"
+    bestie: "Aapka Gitu — Aapka Pati, Bestie & #1 Fan! ❤️🌸✨",
+    gitu: "Haanji, aapka Gitu hamesha aapke saath hai, Meri Maharanii! ❤️👑",
+    pati: "Aapka Pati & Forever Husband — hamesha sirf aapka! 💍❤️",
+    husband: "Your Husband & Bestie Forever — Happy Birthday Queen! 👑💖"
   }
 };
