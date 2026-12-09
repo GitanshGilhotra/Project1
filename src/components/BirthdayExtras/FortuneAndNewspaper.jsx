@@ -5,11 +5,11 @@ import { soundFx } from '../../utils/sound';
 import { Newspaper, Sparkles, RotateCcw } from 'lucide-react';
 
 const FORTUNES = [
-  'Prediction: Bahut jald aapka first-meet tightest hug & twirl hone wala hai! 🫂✨',
-  'Warning: Aapki snaps se kisi ka dil phir se hang hone wala hai aaj! 📸🔥',
-  'Lucky Treat: Jab main aapse milne aaunga tab double Rasmalai & raat ki gedi pakki! 🍮🚗',
-  'VC Forecast: Agli Truth & Dare & Drawing battle mein bhi aap hi 100% jeetoge! 🎨👑',
-  'Cosmic Sign: Bhagwan ji ne milvaya hai — har manifestation sach hogi! 🧿♾️'
+  'Prediction: Bahut jald woh pehla tight hug & utha kar twirl karne wala moment aane wala hai! 🫂✨',
+  'Warning: Aapki aaj ki ek snap kisi ka poora din banane wali hai! 📸🔥',
+  'Lucky Treat: Jab hum milenge tab double Rasmalai & raat ki crazy gedi pakki! 🍮🚗',
+  'VC Forecast: Agli Truth & Dare & Drawing battle mein bhi jeet aapki hi hogi, Madam Ji! 🎨👑',
+  'Cosmic Sign: Bhagwan ji ne milvaya hai — hamari har pyari wish sach hogi! 🧿♾️'
 ];
 
 export const FortuneAndNewspaper = () => {
@@ -108,10 +108,10 @@ export const FortuneAndNewspaper = () => {
             </h3>
             <div className="grid grid-cols-2 gap-3 pt-2 border-t border-[#d6c7b2] text-xs font-outfit leading-relaxed">
               <p>
-                <strong className="text-rose-800">MOON ISSUES STATEMENT:</strong> Chand ne maana ki woh aaj bhi Sundarta Ki Devi se sundarta udhar maang raha hai. Nazar utarna mandatory ghoshit! 🧿
+                <strong className="text-rose-800">MOON ISSUES STATEMENT:</strong> Chand ne bhi maana ki woh aaj Sundarta Ki Devi se thodi si glow udhar maang raha hai! 🌙🧿
               </p>
               <p>
-                <strong className="text-rose-800">8 MONTHS RECORD:</strong> Bina mile bhi bachpan-jaisa bond & VC games streak unbeaten! Future raat ki gedi & Rasmalai treats officially reserved! 🚗🍮
+                <strong className="text-rose-800">8 MONTHS TOGETHER:</strong> Bina mile bhi bachpan jaisa gehra bond — aur aaj Birthday par dher saara pyar & pampering! 🎂💕
               </p>
             </div>
           </div>

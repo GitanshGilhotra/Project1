@@ -34,7 +34,7 @@ export const EndingSection = () => {
         </h2>
 
         <p className="text-2xl md:text-3xl font-cursive text-pink-200 leading-relaxed max-w-xl mx-auto">
-          For being my Bestie, my Madam Ji, my Malkin Sahebaa, my Sundarta Ki Devi, my Sultana, my Rasmalai, my Maharanii, and my #1 priority forever ❤️🧿♾️
+          Meri life ke inn 8 months ko itna peaceful, pyara aur yaadgar banane ke liye. Aaj aapka Birthday hai — hamesha aise hi haste rehna, Meri Maharanii, Meri Cutie Pie & Meri Pyari Rasmalai ❤️🧿♾️
         </p>
 
         <div className="pt-4">
