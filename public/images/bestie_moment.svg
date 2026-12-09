@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="bbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffe4f0"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bbg)"/>
+  <!-- Bear 1 (Brown) -->
+  <circle cx="170" cy="215" r="28" fill="#8d5b4c"/>
+  <circle cx="265" cy="215" r="28" fill="#8d5b4c"/>
+  <circle cx="218" cy="275" r="78" fill="#a66e5e"/>
+  <ellipse cx="218" cy="294" rx="30" ry="22" fill="#fff3ea"/>
+  <circle cx="192" cy="264" r="8" fill="#2d1b18"/>
+  <circle cx="244" cy="264" r="8" fill="#2d1b18"/>
+  <ellipse cx="176" cy="283" rx="13" ry="7" fill="#ff7aa8" opacity="0.6"/>
+  <ellipse cx="218" cy="285" rx="9" ry="7" fill="#2d1b18"/>
+  <path d="M207 298 Q218 310 229 298" stroke="#2d1b18" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- Bear 2 (White/Panda Cream) -->
+  <circle cx="335" cy="215" r="28" fill="#5c4b51"/>
+  <circle cx="430" cy="215" r="28" fill="#5c4b51"/>
+  <circle cx="382" cy="275" r="78" fill="#fffaf5" stroke="#e5d5cf" stroke-width="4"/>
+  <circle cx="356" cy="264" r="8" fill="#2d1b18"/>
+  <circle cx="408" cy="264" r="8" fill="#2d1b18"/>
+  <ellipse cx="424" cy="283" rx="13" ry="7" fill="#ff7aa8" opacity="0.6"/>
+  <ellipse cx="382" cy="285" rx="9" ry="7" fill="#2d1b18"/>
+  <path d="M371 298 Q382 310 393 298" stroke="#2d1b18" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- Big glowing heart between them -->
+  <text x="300" y="180" font-size="68" text-anchor="middle">💖</text>
+  <text x="300" y="465" font-family="Georgia, serif" font-style="italic" font-weight="bold" font-size="34" fill="#9d174d" text-anchor="middle">Celebrating You Always 💕</text>
+</svg>
