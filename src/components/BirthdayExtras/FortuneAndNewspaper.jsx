@@ -108,7 +108,7 @@ export const FortuneAndNewspaper = () => {
             </h3>
             <div className="grid grid-cols-2 gap-3 pt-2 border-t border-[#d6c7b2] text-xs font-outfit leading-relaxed">
               <p>
-                <strong className="text-rose-800">MOON ISSUES STATEMENT:</strong> Chand ne bhi maana ki woh aaj Sundarta Ki Devi se thodi si glow udhar maang raha hai! 🌙🧿
+                <strong className="text-rose-800">ROYAL ALERT:</strong> Aayne ne bhi confess kar diya ki aaj uske paas sabse haseen tasveer sirf Sundarta Ki Devi ki hai! 🪞🧿
               </p>
               <p>
                 <strong className="text-rose-800">8 MONTHS TOGETHER:</strong> Bina mile bhi bachpan jaisa gehra bond — aur aaj Birthday par dher saara pyar & pampering! 🎂💕

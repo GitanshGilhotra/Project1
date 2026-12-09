@@ -4,12 +4,12 @@ import { soundFx } from '../../utils/sound';
 import { Sparkles } from 'lucide-react';
 
 const MIRROR_WHISPERS = [
-  'Aaj chand bhi aapse permission lekar nikla hai! 🌙👑',
-  'Mirror report: Nazar utarni padegi bhyii — Sundarta Ki Devi! 🧿✨',
-  'Alert: Cutie Pieeeee ke outfits dekh ke temperature badh gaya hai! 🔥😚',
-  'Chand bhi aapse sundarta udhar maange aur kahe — aaj main itni pyari lag rahi hoon! 💖',
-  'Bemisaal, Lajawaab, Noor-e-Nazar — literally pure universe mein #1! 🌟',
-  'Mirror says: Meri Malkin Ji ki ek smile hi poora sukoon hai! 💕🍮'
+  'Mirror Alert: Aaj poori kayanat mein sabse zyada glow sirf aapke chehre par hai! ✨👑',
+  'Mirror Report: Nazar utarni padegi bhyii — itni grace aur masoomiyat ek saath kaise?! 🧿💕',
+  'Aap jab bina soche muskura dete ho na, aaina khud sharmake chup ho jaata hai! 🪞💖',
+  'Alert: Cutie Pie ke har ek outfit se screen par heat badh gayi hai aaj! 🔥😚',
+  'Kuch chehre waqt ke saath aur haseen hote hain — bilkul aapki tarah, Noor-e-Nazar! 🌟',
+  'Mirror Secret: Aapki ek chhoti si hassi kisi ki poori duniya roshan kar deti hai! 💕🍮'
 ];
 
 export const MagicMirror = () => {
