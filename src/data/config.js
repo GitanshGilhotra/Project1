@@ -211,18 +211,18 @@ export const maharaniiConfig = {
 
   // 🫙 Wish Jar Notes ("Why You're So Special")
   wishJarNotes: [
-    "Abhi toh mile bhi nahi hain, phir bhi lagta hai bachpan se ek dusre ko jaante hain ♾️✨",
-    "Delhi se aake jab low feel kiya tha, aapne itne pyar se sambhala aur reassure kiya — forever grateful 🥺❤️",
-    "Aap mere liye sirf special nahi, meri sabse badi priority aur safest place ho 👑💕",
-    "Kuch bhi overthink ho toh bina soche bata diya karo — explain karke sab saath solve karenge 🤗",
-    "Aapki snaps & ethnic looks dekh ke lagta hai nazar utarni padegi — Bemisaal, Lajawaab! 🧿🔥",
-    "Chand bhi aapse sundarta udhar maange aur kahe — aaj main itni pyari lag rahi hoon 🌙💖",
-    "Subah ki walks aur aapki meethi shehed-jaisi awaaz sunna mera favourite sukoon hai 🌅🍯",
-    "Sapno mein bhi aap hi aate ho — kabhi Garba wale, kabhi College wale pyare dreams 🌌✨",
-    "Future mein sath khana banana, dance karna, office drop/pickup aur raat ki gedi wait kar rahi hai 🚗🍳",
-    "Jab milenge tab ek dum tight hug karke ghumunga aur dher saari gilli puchie dunga 🫂😚",
-    "Bhagwan ji ne milvaya hai — hum jo manifest karte hain woh sab zaroor poora hoga 🙏💕",
-    "Meri Madam Ji, Malkin Sahebaa, Sundarta Ki Devi & pyari Rasmalai — Happy Birthday! 🎂🍮"
+    "Aapki hassi sunkar hi poora din fresh aur peaceful ho jaata hai 🌸💕",
+    "Subah ki thandi hawa mein aapki shehed-jaisi awaaz mere liye duniya ka best sukoon hai 🌅🍯",
+    "Aap jis tarah bina bole mera low mood samajh jaate ho — koi itna apna kaise ho sakta hai 🥺❤️",
+    "Aapke chehre ka natural glow aur cute blush dekh ke dil pighal jaata hai 😚✨",
+    "Kabhi aap meri cute Student Sahebaa bante ho, kabhi teacher — saath mein grow karna best lagta hai 📚💖",
+    "Aapki pyari jhulfein kaan ke peeche karne ka khwab sabse pyara hai 🧿🌙",
+    "VC pe aapke saath Truth & Dare aur Drawing khelte hue time kab nikal jaata hai pata hi nahi chalta 🎨💕",
+    "Garba ho ya College ke sapne — neend mein bhi aapki hi pyari baatein chalti hain 🌌✨",
+    "Insecurities kabhi mat rakhna Cutie Pie — mere liye aap har roop mein 100% perfect ho 👑❤️",
+    "8 months ho gaye aur ek din bhi aisa nahi gaya jab aapse baat karke smile na aayi ho ♾️😊",
+    "Aane wale har saal aapka Birthday pehle se bhi zyada grand aur special banana hai 🎂🎉",
+    "Bhagwan ji ne milvaya hai toh hamari har choti manifestation zaroor sach hogi 🙏💖"
   ],
 
   // 🌌 Constellation of Us (Interactive Starry Map)
@@ -278,11 +278,11 @@ export const maharaniiConfig = {
       label: "Open on your Birthday 🎂",
       color: "from-emerald-400/30 to-pink-500/30",
       badge: "Birthday + 8 Months 👑",
-      message: `Hayeeeeeeee Happy Happy Birthday meri pyariii Cutie Pieeeee, meri Maharanii Sahebaa ji, meri Malkin Ji, meri Rasmalaiiii! 🎂👑🥹💕
+      message: `Happy Birthday Meri Birthday Princess & Pyariii Rasmalaiii! 🎂🎉
 
-Aaj duniya ka sabse special din hai kyunki aaj Bhagwan ji ne mere liye ek angel ko iss duniya mein bheja tha! Aur issi birthday ke saath hamare 8 months bhi pure ho gaye — abhi tak mile bhi nahi hain, phir bhi lagta hai jaise bachpan se saath hain.
+Subah uthte hi sabse pehle yeh padho: aaj koi stress nahi, koi choti-moti tension nahi — aaj sirf aapki hassi, cake aur unlimited pampering ka din hai! 8 months se har roz meri duniya ko itna bright aur happy banane ke liye thank you.
 
-Bas yahi dua hai ki aap hamesha aise hi haste raho, chamakte raho, aapki har ek wish poori ho, aur bahut jald hum aapka birthday saath mein celebrate karein — tight hug, cake aur dher saare pyar ke saath! 🎂🧿♾️❤️`
+Bhagwan ji se bas yahi dua hai ki aapka yeh naya saal aapke liye sabse lucky, peaceful aur magical ho — aur agla birthday hum saath mein cake kaat kar celebrate karein! 👑🧿✨❤️`
     }
   ],
 
@@ -300,29 +300,29 @@ Bas yahi dua hai ki aap hamesha aise hi haste raho, chamakte raho, aapki har ek 
 
   // 💌 Cute Compliment / Love Notes Generator (Auto rotates)
   compliments: [
-    "Happy Birthday Meri Madam Ji, Malkin Sahebaa & Maharanii 👑🎂",
-    "Abhi mile bhi nahi phir bhi itna pyar — jab milenge tab sabse pyara couple honge ♾️🧿",
-    "Aapki toh nazar utarni padegi bhyii — Sundarta Ki Devi Ji 🧿✨",
-    "Chand bhi aapse sundarta udhar maange — aap literally Miss Universe ho 🌙💖",
-    "Kuch bhi overthink ho toh seedha bata dena, main hamesha saath khada hoon 🤗❤️",
-    "Diwali & ethnic snaps mein literally aag laga dete ho, Meri Sultana 🔥😚",
-    "Delhi ke baad jab low tha tab aapne sambhala — forever grateful Meri Rasmalai 🍮💕",
-    "Future mein sath khana banana, dance karna & raat ki gedi wait kar rahi hai 🚗🍳",
-    "Sapne mein bhi aap hi aate ho — Garba ho ya College dreams 🌌✨",
-    "Aap meri har choti cheez ka dhyan rakhte ho — meri #1 priority hamesha ❤️👑"
+    "Happy Birthday Meri Maharanii, Malkin Sahebaa & Jaan-e-Jahan 👑🎂",
+    "Chand bhi aapse permission lekar nikla hoga aaj — itna jo glow kar rahe ho 🌙✨",
+    "Aapki aankhon mein alag hi sukoon hai, Meri Noor-e-Nazar 👁️🧿",
+    "Har outfit mein itne graceful lagte ho ki bas dekhta hi reh jaun 😚💕",
+    "Distance sirf map par hai — dil se toh aap har second mere saamne baithe lagte ho ❤️",
+    "Aap meri favourite notification ho jispe bina soche smile aa jaati hai 📱💖",
+    "Aapke cheeks pull karke aapko hasaane ka mann har roz karta hai 🥺🎀",
+    "8 months ka yeh bond bilkul bachpan ki dosti jaisa pure aur unbreakable hai ♾️🌸",
+    "Meri Pyari Rasmalai — aapki har ek ada dil chura le jaati hai 🍮👑",
+    "Har birthday par aap aise hi chamakte raho, Meri Miss Universe 🌟🎂"
   ],
 
   // 🌎 Our Journey & Future Timeline
   timeline: [
-    { id: 1, title: "Bachpan Jaisa Bond ✨", desc: "8 months complete ho gaye aur lagta hi nahi abhi mile hain — jaise bachpan se saath the!", icon: "✨" },
-    { id: 2, title: "Morning Walks & Voices 🌅", desc: "Subah ki fresh hawa aur aapki meethi shehed-jaisi awaaz — aankh theek hote hi firse double masti!", icon: "🌅" },
+    { id: 1, title: "Bachpan Jaisa Bond ✨", desc: "8 months beet gaye aur lagta hi nahi abhi mile hain — jaise hamesha se ek dusre ko jaante the!", icon: "✨" },
+    { id: 2, title: "Morning Walks & Voices 🌅", desc: "Subah ki fresh hawa aur aapki meethi awaaz sunke din ki shuruwat hona sabse pyara tha!", icon: "🌅" },
     { id: 3, title: "Delhi → Fatehabad VC Relief 📹", desc: "Jab low feel hua tab aapne sambhala, aur Bhagwan ji ne VC & calls ka raasta bhi set kar diya!", icon: "📞" },
-    { id: 4, title: "Snaps & Ethnic Darshan 📸", desc: "Diwali aur har outfit mein Bemisaal & Lajawaab — aapki toh nazar utarni padegi 🧿!", icon: "📸" },
-    { id: 5, title: "VC Games: Questions, T&D & Drawing 🎨", desc: "Student-teacher masti aur VC pe Question games, Truth & Dare aur Drawing battles!", icon: "🎮" },
-    { id: 6, title: "Happy Birthday Maharanii 🎂", desc: "Celebrating Meri Madam Ji, Malkin Sahebaa & Rasmalai — may every wish come true!", icon: "🎂" },
-    { id: 7, title: "Future: First Tight Hug 🫂", desc: "Jab pehli baar milenge — utha ke twirl, tightest hug aur duniya bhula dene wala sukoon!", icon: "🤗" },
-    { id: 8, title: "Future: Cooking, Office & Gedi 🚗", desc: "Sath ready hona, office drop/pickup, udham machate hue khana banana, dance aur raat ki gedi!", icon: "🌙" },
-    { id: 9, title: "Forever & Every Milestone ♾️", desc: "Kitne bhi ups & downs aayein, spark & pyar hamesha badhta rahega — Bhagwan ji saath hain!", icon: "💍" }
+    { id: 4, title: "Snaps & Ethnic Darshan 📸", desc: "Diwali saree ho ya cozy hoodie — har look mein Bemisaal & Lajawaab lagte ho 🧿!", icon: "📸" },
+    { id: 5, title: "VC Games & Student Masti 🎨", desc: "Kabhi student-teacher ban ke padhna, kabhi VC pe Question games, Truth & Dare aur Drawing!", icon: "🎓" },
+    { id: 6, title: "Happy Birthday Maharanii 🎂", desc: "Celebrating aaj ka sabse bada din — may every single birthday wish of yours come true!", icon: "🎂" },
+    { id: 7, title: "Future: First Tight Hug 🫂", desc: "Jab pehli baar milenge — utha ke twirl karne wala hug aur saari doori khatam!", icon: "🤗" },
+    { id: 8, title: "Future: Cooking, Office & Gedi 🚗", desc: "Sath ready hona, office drop/pickup, hasi-mazaak mein khana banana aur raat ki gedi!", icon: "🌙" },
+    { id: 9, title: "Forever & Every Milestone ♾️", desc: "Har ups & downs mein haath thaam ke saath chalna — Bhagwan ji hamesha saath hain!", icon: "💍" }
   ],
 
   // 🌸 Promise Checklist
@@ -371,21 +371,21 @@ Bas yahi dua hai ki aap hamesha aise hi haste raho, chamakte raho, aapki har ek 
   // 📜 Open Letter (Used in both Story Mode & Wonderland!)
   letter: {
     heading: "Dear Meri Maharanii Sahebaa 👑",
-    date: "Birthday + 8 Months Special 🎂💌",
-    body: `Hayeeeeeeeeeee🥹🥹🥹💕 Happy Happy Happy Birthday meriiii pyariiiii Cutieeeee Pieeeeeee, meriiii Madam Ji, meriiii Malkin Sahebaaaa, meriiii Malika-e-Husnnnnn, meriiii Sultanaaaaa, meriiii Noor-e-Nazarrrrr, meriiii Dil-Nasheen, meriiii Jaan-e-Jahannnn aur meriiii pyariiiii meethi meethi Rasmalaiiiiiii! 🎂👑🧿❤️
+    date: "Birthday + 8 Months Keepsake 🎂💌",
+    body: `Hayeeeeeeeeeee🥹🥹💕 Happy Happy Birthday meri pyariii Cutie Pie, meri Madam Ji, meri Malkin Sahebaa, meri Sultana aur meri pyariii meethi Rasmalaiii! 🎂👑❤️
 
-Aaj mere liye poori duniya ka sabse special din hai — kyunki aaj meri sabse pyari, sabse precious insaan ka Birthday hai! Bhagwan ji ka dil se jitna shukriya karun utna kam hai ki aaj ke din unhone aap jaisi pure angel ko iss duniya mein bheja, aur phir meri zindagi mein laaya. Aaj aapke Birthday ke saath hamare 8 months bhi pure ho gaye — aur sachiii bolun toh abhi tak hum mile bhi nahi hain, phir bhi aisa lagta hi nahi ki sirf 8 months pehle mile the... kabhi kabhi lagta hai jaise bachpan se hi ek dusre ko jaante hain, bas milna thoda late hua! ♾️💕
+Aaj ka din mere liye sirf ek date nahi hai — aaj woh festival hai jab Bhagwan ji ne iss duniya ko uski sabse pyari, sabse pure roshni di thi. Aapke iss special Birthday ke saath hamare pyaare se 8 months bhi pure ho gaye, aur sach bolun toh abhi tak hum mile bhi nahi hain, phir bhi lagta hi nahi ki kabhi anjaan the... bilkul bachpan ki dosti jaisa sukoon milta hai aapke saath! ♾️🧿
 
-Aapke saath distance vistance toh kuch lagta hi nahi hai — itna pyar, itni care, itni understanding aur har choti cheez ka dhyan rakhna... Delhi se aane ke baad jab main itna low feel kar raha tha, tab aapne itne pyar se mujhe samjhaya aur reassure kiya, aur Bhagwan ji ne bhi VC aur calls ka sab raasta set kar diya! Hamare VC par Question wale games, Truth & Dare aur Drawing games khelna, subah ki fresh walks aur aapki meethi shehed-jaisi awaaz, aur aapki pyari snaps jinpe chand bhi aapse sundarta udhar maange aur mujhe aapki nazar utarni padti hai 🧿 — har ek pal dil mein sukoon bhar deta hai!
+Jab main Delhi se aake thoda low aur udaas feel kar raha tha, tab aapne jis tarah mujhe samjhaya, sambhala aur hausla diya — uss care ko main kabhi nahi bhool sakta. Phir Fatehabad mein bhi hamare VC aur calls ka sab smoothly set ho jaana... lagta hai Bhagwan ji bhi chahte hain ki hamari baatein aur hassi kabhi na ruke! Raat ko aapse pyari baatein karke sone mein jo sukoon aur neend aati hai, woh kahin aur nahi milti. 🌙💕
 
-Bas yaad rakhna Meri Maharanii — aap mere liye sabse precious aur meri #1 priority ho. Kabhi bhi koi overthinking ho toh bina soche seedha mujhe bata diya karo, main hamesha aapke saath khada hoon. Aur future mein jab hum milenge — aapko utha ke twirl karne wala tight hug, dher saari gilli puchie, sath mein dance aur bakchodi karte hue khana banana, office drop aur pickup, raat ki crazy gedi aur WWE pillow fights — sab kuch Bhagwan ji sach karenge! 🚗🍳🫂
+Aap meri zindagi ki har choti khushi ki wajah ho — chahe woh subah ki walks pe aapki awaaz ho, VC par hamare Question games, Truth & Dare aur Drawing ki masti ho, ya aapki snaps jinhe dekh ke mera poora din ban jaata hai. Bas itna yaad rakhna: aap meri #1 priority ho, aur kabhi bhi mann mein koi overthinking aaye toh bina soche seedha mujhe bata dena — hum har baat pyaar se saath milkar suljha lenge. 🤗
 
-Iss Birthday par meri bas yahi wish hai ki aap hamesha aise hi haste raho, glow karte raho, aapke har sapne poore hon, aur aane wale har Birthday par main aise hi aapko pareshan karun, utna hi care aur respect dun, aur har month ek nayi pyari memory add karta rahun! Thank you meri zindagi ko itna peaceful, happy aur yaadgar banane ke liye.
+Aane wale saalon mein jab hum finally milenge — subah saath uth kar ready hona, office pickup-drop, kitchen mein dance aur masti karte hue khana banana, raat ki gedi, WWE pillow fights aur woh pehla tight hug — har ek sapna zaroor sach hoga! Tab tak iss Birthday par meri bas yahi dua hai ki aap hamesha aise hi haste raho, chamakte raho aur aapki har wish poori ho.
 
-Happiest Birthday once again, Meri Miss Universe! 🎂🌙✨
+Happiest Birthday once again, Meri Noor-e-Nazar & Miss Universe! 🎂✨
 Forever & Always,
 Your Bestie ❤️`,
-    ps: "P.S. Birthday wish + first meet pe tightest hug, twirl aur raat ki gedi pakki hai, Meri Rasmalai! 🫂🚗💋"
+    ps: "P.S. Aaj poora din sirf khush rehna & cake enjoy karna — aapka Bestie hamesha aapke liye cheer kar raha hai! 🎂👑💖"
   },
 
   // 🎵 Lofi Audio Tracks + Built-in Music Box fallback
