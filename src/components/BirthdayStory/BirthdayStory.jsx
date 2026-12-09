@@ -700,7 +700,7 @@ export const BirthdayStory = ({ onStartMusic, onEnterWonderland }) => {
                       </span>
                     </div>
 
-                    <div className="flex-1 overflow-y-auto overscroll-contain touch-pan-y letter-scroll pr-2.5 py-3 font-outfit text-[15px] sm:text-base font-medium text-[#3d1626] leading-relaxed whitespace-pre-line select-text">
+                    <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain touch-pan-y letter-scroll pr-2.5 py-3 font-outfit text-[15px] sm:text-base font-medium text-[#3d1626] leading-relaxed whitespace-pre-line select-text">
                       {maharaniiConfig.letter.body}
                     </div>
 

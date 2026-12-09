@@ -79,7 +79,7 @@ export const OpenLetter = () => {
                 <Heart className="w-7 h-7 text-pink-500 fill-pink-500 shrink-0" />
               </div>
 
-              <div className="flex-1 overflow-y-auto overscroll-contain touch-pan-y letter-scroll pr-3 py-4 text-base md:text-lg font-outfit font-medium leading-relaxed text-gray-800 whitespace-pre-line select-text">
+              <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain touch-pan-y letter-scroll pr-3 py-4 text-base md:text-lg font-outfit font-medium leading-relaxed text-gray-800 whitespace-pre-line select-text">
                 {maharaniiConfig.letter.body}
               </div>
 

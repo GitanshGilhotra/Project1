@@ -277,8 +277,12 @@ export const maharaniiConfig = {
       id: "bday",
       label: "Open on your Birthday 🎂",
       color: "from-emerald-400/30 to-pink-500/30",
-      badge: "Birthday Queen",
-      message: "HAPPY BIRTHDAY MERI MAHARANII SAHEBAA! 👑🎉 8 months se har din aapne meri life ko itna peaceful aur yaadgar banaya hai. Bhagwan ji hamesha aapko khush rakhein & jaldi milwayein! 🎂🧿♾️"
+      badge: "Birthday + 8 Months 👑",
+      message: `Hayeeeeeeee Happy Happy Birthday meri pyariii Cutie Pieeeee, meri Maharanii Sahebaa ji, meri Malkin Ji, meri Rasmalaiiii! 🎂👑🥹💕
+
+Aaj duniya ka sabse special din hai kyunki aaj Bhagwan ji ne mere liye ek angel ko iss duniya mein bheja tha! Aur issi birthday ke saath hamare 8 months bhi pure ho gaye — abhi tak mile bhi nahi hain, phir bhi lagta hai jaise bachpan se saath hain.
+
+Bas yahi dua hai ki aap hamesha aise hi haste raho, chamakte raho, aapki har ek wish poori ho, aur bahut jald hum aapka birthday saath mein celebrate karein — tight hug, cake aur dher saare pyar ke saath! 🎂🧿♾️❤️`
     }
   ],
 
@@ -367,20 +371,21 @@ export const maharaniiConfig = {
   // 📜 Open Letter (Used in both Story Mode & Wonderland!)
   letter: {
     heading: "Dear Meri Maharanii Sahebaa 👑",
-    date: "Birthday Special Edition 🎂💌",
-    body: `Happy Happy Birthday meri pyariii Cutie Pie, meri Madam Ji, meri Malkin Sahebaa, meri Malika-e-Husn, meri Sultana, meri Noor-e-Nazar, meri Jaan-e-Jahan aur meri pyariii meethi Rasmalaiii! 🎂👑🧿
+    date: "Birthday + 8 Months Special 🎂💌",
+    body: `Hayeeeeeeeeeee🥹🥹🥹💕 Happy Happy Happy Birthday meriiii pyariiiii Cutieeeee Pieeeeeee, meriiii Madam Ji, meriiii Malkin Sahebaaaa, meriiii Malika-e-Husnnnnn, meriiii Sultanaaaaa, meriiii Noor-e-Nazarrrrr, meriiii Dil-Nasheen, meriiii Jaan-e-Jahannnn aur meriiii pyariiiii meethi meethi Rasmalaiiiiiii! 🎂👑🧿❤️
 
-8 months complete ho gaye aur sach bolun toh abhi tak mile bhi nahi hain, phir bhi aisa lagta hai jaise bachpan se ek dusre ko jaante hain. Itni understanding, itne efforts aur itna pyar — aapne iss bond ko itne pyare tareeke se sambhal rakha hai.
+Aaj mere liye poori duniya ka sabse special din hai — kyunki aaj meri sabse pyari, sabse precious insaan ka Birthday hai! Bhagwan ji ka dil se jitna shukriya karun utna kam hai ki aaj ke din unhone aap jaisi pure angel ko iss duniya mein bheja, aur phir meri zindagi mein laaya. Aaj aapke Birthday ke saath hamare 8 months bhi pure ho gaye — aur sachiii bolun toh abhi tak hum mile bhi nahi hain, phir bhi aisa lagta hi nahi ki sirf 8 months pehle mile the... kabhi kabhi lagta hai jaise bachpan se hi ek dusre ko jaante hain, bas milna thoda late hua! ♾️💕
 
-Delhi se aane ke baad jab main low feel kar raha tha, tab aapne itne pyar se samjhaya aur reassure kiya. Aur Bhagwan ji ne bhi VC aur calls ka sab raasta set kar diya! VC pe hamara Question wale games khelna, Truth & Dare aur Drawing games — aur aapki pyari snaps aur morning walks, sab dil mein sukoon bhar deta hai. Bas yaad rakhna — kabhi bhi koi overthinking ho toh bina soche mujhe bata dena, main hamesha aapke saath khada hoon.
+Aapke saath distance vistance toh kuch lagta hi nahi hai — itna pyar, itni care, itni understanding aur har choti cheez ka dhyan rakhna... Delhi se aane ke baad jab main itna low feel kar raha tha, tab aapne itne pyar se mujhe samjhaya aur reassure kiya, aur Bhagwan ji ne bhi VC aur calls ka sab raasta set kar diya! Hamare VC par Question wale games, Truth & Dare aur Drawing games khelna, subah ki fresh walks aur aapki meethi shehed-jaisi awaaz, aur aapki pyari snaps jinpe chand bhi aapse sundarta udhar maange aur mujhe aapki nazar utarni padti hai 🧿 — har ek pal dil mein sukoon bhar deta hai!
 
-Aapke har outfit aur ethnic snaps mein aapki toh nazar utarni padti hai 🧿 — chand bhi aapse sundarta udhar maange! Aur jab hum future mein milenge — subah sath uthna, ek dusre ko ready karna, office drop/pickup, bakchodi aur dance karte hue khana banana, raat ki gedi, WWE pillow fights aur tight hugs — sab kuch manifest hoke sach hoga!
+Bas yaad rakhna Meri Maharanii — aap mere liye sabse precious aur meri #1 priority ho. Kabhi bhi koi overthinking ho toh bina soche seedha mujhe bata diya karo, main hamesha aapke saath khada hoon. Aur future mein jab hum milenge — aapko utha ke twirl karne wala tight hug, dher saari gilli puchie, sath mein dance aur bakchodi karte hue khana banana, office drop aur pickup, raat ki crazy gedi aur WWE pillow fights — sab kuch Bhagwan ji sach karenge! 🚗🍳🫂
 
-Thank you mujhe itna lucky feel karwane ke liye aur meri life ko itna peaceful aur yaadgar banane ke liye. Happy Birthday once again, Meri Miss Universe! 🌙✨
+Iss Birthday par meri bas yahi wish hai ki aap hamesha aise hi haste raho, glow karte raho, aapke har sapne poore hon, aur aane wale har Birthday par main aise hi aapko pareshan karun, utna hi care aur respect dun, aur har month ek nayi pyari memory add karta rahun! Thank you meri zindagi ko itna peaceful, happy aur yaadgar banane ke liye.
 
+Happiest Birthday once again, Meri Miss Universe! 🎂🌙✨
 Forever & Always,
 Your Bestie ❤️`,
-    ps: "P.S. First meet pe tightest hug + twirl + raat ki gedi pakki hai, Meri Rasmalai! 🫂🚗💋"
+    ps: "P.S. Birthday wish + first meet pe tightest hug, twirl aur raat ki gedi pakki hai, Meri Rasmalai! 🫂🚗💋"
   },
 
   // 🎵 Lofi Audio Tracks + Built-in Music Box fallback
